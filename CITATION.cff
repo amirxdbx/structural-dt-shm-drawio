@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these icons in a publication, please cite them as below."
+title: "Structural digital twin, SHM and remote-sensing icons for draw.io"
+version: 1.0.0
+date-released: 2026-12-03
+license: CC-BY-4.0
+type: dataset
+authors:
+  - given-names: "Amirhossein"
+    family-names: "Mohammadi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/amirxdbx/structural-dt-shm-drawio"
+keywords:
+  - structural health monitoring
+  - digital twin
+  - remote sensing
+  - draw.io
+  - icons
+  - structural engineering
